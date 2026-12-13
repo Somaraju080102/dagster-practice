@@ -1,0 +1,8 @@
+cat > .gitignore << 'EOF'
+dagster_home/
+__pycache__/
+*.pyc
+.env
+*.duckdb
+.venv/
+EOF
